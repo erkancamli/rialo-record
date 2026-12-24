@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rialo-record.netlify.app/sitemap.xml
